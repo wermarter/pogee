@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#183541">
+    <title>Pogee</title>
+    <link rel="icon" href="./art/egg.png">
+    <link rel="preload" href="./art/valley.png" as="image" media="(aspect-ratio > 13/10)">
+    <link rel="preload" href="./art/valley-square.png" as="image" media="(3/4 <= aspect-ratio <= 13/10)">
+    <link rel="preload" href="./art/valley-tall.png" as="image" media="(aspect-ratio < 3/4)">
+    <link rel="preload" href="./art/wordmark.png" as="image">
+    <script type="module" crossorigin src="/pogee/assets/index-BauK3aiA.js"></script>
+    <link rel="stylesheet" crossorigin href="/pogee/assets/index-BjOwpiz9.css">
+  </head>
+  <body>
+    <main id="app" data-view="home">
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <canvas id="scene" aria-label="Pogee game world" hidden></canvas>
+      <section id="home" aria-label="Start playing">
+        <div class="welcome">
+          <h1 class="logo"><img src="./art/wordmark.png" alt="Pogee" draggable="false"></h1>
+          <form id="login" class="panel" autocomplete="off">
+            <label for="guest" class="section-title">Guest name</label>
+            <div class="name-row">
+              <div class="field">
+                <span data-icon="profile"></span>
+                <input id="guest" name="guest" type="text" maxlength="16" placeholder="Enter your name" spellcheck="false" autocapitalize="words" enterkeyhint="go" aria-describedby="save-hint">
+              </div>
+              <button class="btn dice" type="button" data-action="random" aria-label="Random name" title="Random name"><span data-icon="dice"></span></button>
+            </div>
+            <button class="btn primary start" type="submit"><span id="start-text">Start adventure</span><span data-icon="play"></span></button>
+            <div id="save-hint" role="status"></div>
+          </form>
+        </div>
+        <button class="btn controls-btn" data-action="help"><span data-icon="controller"></span>Controls</button>
+        <small class="version">v0.1.0</small>
+      </section>
+      <nav id="utilities" aria-label="Game settings"></nav>
+      <section id="glade" hidden aria-label="Hatch a Pogi">
+        <button class="btn square back" data-action="home" aria-label="Back to guest names" title="Back"><span data-icon="back"></span></button>
+        <div id="hatch-stage"></div>
+      </section>
+      <section id="hud" hidden aria-label="Game controls"></section>
+      <div id="loading" role="status" hidden></div>
+      <div id="announcement" aria-live="polite"></div>
+      <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+    </main>
+  </body>
+</html>
