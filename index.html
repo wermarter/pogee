@@ -10,8 +10,8 @@
     <link rel="preload" href="./art/valley-square.png" as="image" media="(3/4 <= aspect-ratio <= 13/10)">
     <link rel="preload" href="./art/valley-tall.png" as="image" media="(aspect-ratio < 3/4)">
     <link rel="preload" href="./art/wordmark.png" as="image">
-    <script type="module" crossorigin src="/pogee/assets/index-Cg-S3iZZ.js"></script>
-    <link rel="stylesheet" crossorigin href="/pogee/assets/index-BUKkMnvA.css">
+    <script type="module" crossorigin src="/pogee/assets/index-DQkLGzp2.js"></script>
+    <link rel="stylesheet" crossorigin href="/pogee/assets/index-cL3jJgUz.css">
   </head>
   <body>
     <main id="app" data-view="home">
@@ -43,6 +43,14 @@
       </section>
       <section id="hud" hidden aria-label="Game controls"></section>
       <div id="loading" role="status" hidden></div>
+      <section id="prologue" aria-label="The Long Night" hidden>
+        <div class="night-shot" aria-hidden="true"><canvas width="1024" height="512"></canvas></div>
+        <div class="night-caption" aria-live="polite">
+          <h2></h2><p></p>
+          <div aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+        <button data-action="skip" aria-label="Skip opening" aria-keyshortcuts="Escape">Skip <span data-icon="play"></span></button>
+      </section>
       <div id="announcement" aria-live="polite"></div>
       <dialog id="modal" aria-labelledby="dialog-title"></dialog>
     </main>
