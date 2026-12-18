@@ -1,0 +1,17 @@
+{
+  "name": "Pogee",
+  "short_name": "Pogee",
+  "description": "Hatch a Pogi, build an elemental squad and bring daylight back to nine regions.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#183541",
+  "theme_color": "#183541",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/pogee-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/pogee-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/pogee-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

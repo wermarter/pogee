@@ -5,13 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#183541">
     <title>Pogee</title>
-    <link rel="icon" href="./art/egg.png">
-    <link rel="preload" href="./art/valley.png" as="image" media="(aspect-ratio > 13/10)">
-    <link rel="preload" href="./art/valley-square.png" as="image" media="(3/4 <= aspect-ratio <= 13/10)">
-    <link rel="preload" href="./art/valley-tall.png" as="image" media="(aspect-ratio < 3/4)">
-    <link rel="preload" href="./art/wordmark.png" as="image">
-    <script type="module" crossorigin src="/pogee/assets/index-D68WUycj.js"></script>
-    <link rel="stylesheet" crossorigin href="/pogee/assets/index-D4VY8Rz-.css">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Pogee">
+    <link rel="manifest" href="/pogee/manifest.webmanifest">
+    <link rel="icon" href="/pogee/icons/pogee-48.png" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="/pogee/icons/pogee-180.png" sizes="180x180">
+    <link rel="preload" href="./art/valley.webp" as="image" media="(aspect-ratio > 13/10)">
+    <link rel="preload" href="./art/valley-square.webp" as="image" media="(3/4 <= aspect-ratio <= 13/10)">
+    <link rel="preload" href="./art/valley-tall.webp" as="image" media="(aspect-ratio < 3/4)">
+    <link rel="preload" href="./art/wordmark.webp" as="image">
+    <script type="module" crossorigin src="/pogee/assets/index-WKY9x40e.js"></script>
+    <link rel="stylesheet" crossorigin href="/pogee/assets/index-B_P-4rt1.css">
   </head>
   <body>
     <main id="app" data-view="home">
@@ -19,7 +24,7 @@
       <canvas id="scene" aria-label="Pogee game world" hidden></canvas>
       <section id="home" aria-label="Start playing">
         <div class="welcome">
-          <h1 class="logo"><img src="./art/wordmark.png" alt="Pogee" draggable="false"></h1>
+          <h1 class="logo"><img src="./art/wordmark.webp" alt="Pogee" draggable="false"></h1>
           <form id="login" class="panel" autocomplete="off">
             <label for="guest" class="section-title">Guest name</label>
             <div class="name-row">
@@ -35,6 +40,7 @@
           </form>
         </div>
         <button class="btn controls-btn" data-action="help"><span data-icon="controller"></span>Controls</button>
+        <button class="btn gold offline-btn" type="button" data-action="offline" hidden></button>
         <small class="version">v0.1.0</small>
       </section>
       <nav id="utilities" aria-label="Game settings"></nav>
